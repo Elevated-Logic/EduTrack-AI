@@ -1,0 +1,16 @@
+EduTrack AI - Academic Early Warning Model
+Algorithm: RandomForestClassifier (200 trees)
+Data: UCI Student Performance (student-mat.csv), 395 students
+Rule: G3 >= 10 -> Pass, otherwise Fail
+Features: studytime, failures, absences, G1, G2
+Split: 80% train (316) / 20% test (79)
+
+Accuracy : 0.886
+Precision (Fail class): 0.793
+Recall (Fail class)   : 0.885
+
+Confusion Matrix:
+[[23  3]
+ [ 6 47]]
+
+Note: demo results only, not a judgment on any real student.
