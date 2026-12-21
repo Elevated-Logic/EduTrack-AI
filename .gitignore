@@ -1,0 +1,17 @@
+# بيئة بايثون
+.venv*/
+venv/
+__pycache__/
+*.pyc
+
+# بيانات حساسة لا تُرفع أبداً
+*.db
+*.sqlite3
+uploads/
+certs/
+edutrack_config.json
+.env
+
+# محررات
+.idea/
+.vscode/

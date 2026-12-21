@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+qrcode[pil]
+cryptography
+pandas
+numpy
+joblib
+scikit-learn==1.6.1
